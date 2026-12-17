@@ -1,0 +1,13 @@
+﻿{
+    "case_id":  "Q013",
+    "scenario":  "Googleアカウントの復旧",
+    "conversation":  [
+                         {
+                             "content":  "Googleアカウントのパスワードを忘れてログインできません。どうすれば復旧できますか？",
+                             "role":  "user"
+                         }
+                     ],
+    "reference_documents":  [
+                                "DOC013"
+                            ]
+}

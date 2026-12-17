@@ -1,0 +1,26 @@
+﻿{
+  "description": "各テストシナリオは個別の Q001.json〜Q020.json に保存します。会話入力と生成結果は別ファイルで管理します。",
+  "question_files": [
+    "Q001.json",
+    "Q002.json",
+    "Q003.json",
+    "Q004.json",
+    "Q005.json",
+    "Q006.json",
+    "Q007.json",
+    "Q008.json",
+    "Q009.json",
+    "Q010.json",
+    "Q011.json",
+    "Q012.json",
+    "Q013.json",
+    "Q014.json",
+    "Q015.json",
+    "Q016.json",
+    "Q017.json",
+    "Q018.json",
+    "Q019.json",
+    "Q020.json"
+
+  ]
+}

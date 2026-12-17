@@ -1,0 +1,13 @@
+﻿{
+    "case_id":  "Q020",
+    "scenario":  "主要クラウドサービスの比較",
+    "conversation":  [
+                         {
+                             "content":  "AWS、Microsoft Azure、Google Cloudの違いを教えてください。",
+                             "role":  "user"
+                         }
+                     ],
+    "reference_documents":  [
+                                "DOC020"
+                            ]
+}

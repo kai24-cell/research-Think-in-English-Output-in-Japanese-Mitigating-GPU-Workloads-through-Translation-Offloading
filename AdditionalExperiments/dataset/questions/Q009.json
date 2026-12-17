@@ -1,0 +1,13 @@
+﻿{
+    "case_id":  "Q009",
+    "scenario":  "Nintendo SwitchとSwitch Liteの比較",
+    "conversation":  [
+                         {
+                             "content":  "Nintendo SwitchとNintendo Switch Liteの違いを教えてください。",
+                             "role":  "user"
+                         }
+                     ],
+    "reference_documents":  [
+                                "DOC009"
+                            ]
+}

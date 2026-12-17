@@ -1,0 +1,13 @@
+﻿{
+    "case_id":  "Q019",
+    "scenario":  "プロジェクトの進捗整理",
+    "conversation":  [
+                         {
+                             "content":  "プロジェクトの進捗報告を、完了したこと、残っている課題、今後の予定に分けて整理してください。",
+                             "role":  "user"
+                         }
+                     ],
+    "reference_documents":  [
+                                "DOC019"
+                            ]
+}

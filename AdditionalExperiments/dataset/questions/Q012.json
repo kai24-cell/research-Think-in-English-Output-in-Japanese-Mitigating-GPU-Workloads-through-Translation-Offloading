@@ -1,0 +1,13 @@
+﻿{
+    "case_id":  "Q012",
+    "scenario":  "Netflixの解約",
+    "conversation":  [
+                         {
+                             "content":  "Netflixを解約する方法と、解約後いつまで視聴できるかを教えてください。",
+                             "role":  "user"
+                         }
+                     ],
+    "reference_documents":  [
+                                "DOC012"
+                            ]
+}

@@ -1,0 +1,13 @@
+﻿{
+    "case_id":  "Q005",
+    "scenario":  "京都鉄道博物館の利用案内",
+    "conversation":  [
+                         {
+                             "content":  "京都鉄道博物館の開館日や営業時間、入館料、チケットの買い方を教えてください。",
+                             "role":  "user"
+                         }
+                     ],
+    "reference_documents":  [
+                                "DOC005"
+                            ]
+}

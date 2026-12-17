@@ -1,0 +1,13 @@
+﻿{
+    "case_id":  "Q010",
+    "scenario":  "トヨタ自動車の沿革",
+    "conversation":  [
+                         {
+                             "content":  "トヨタ自動車が自動車事業を始めてから、どのように発展してきたのか教えてください。",
+                             "role":  "user"
+                         }
+                     ],
+    "reference_documents":  [
+                                "DOC010"
+                            ]
+}

@@ -1,0 +1,13 @@
+﻿{
+    "case_id":  "Q007",
+    "scenario":  "トヨタのハイブリッド技術",
+    "conversation":  [
+                         {
+                             "content":  "トヨタのハイブリッド車は、エンジンとモーターをどう使い分けて走るのですか？",
+                             "role":  "user"
+                         }
+                     ],
+    "reference_documents":  [
+                                "DOC007"
+                            ]
+}

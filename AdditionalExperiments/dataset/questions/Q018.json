@@ -1,0 +1,13 @@
+﻿{
+    "case_id":  "Q018",
+    "scenario":  "RAGシステムの構成",
+    "conversation":  [
+                         {
+                             "content":  "一般的なRAGシステムは、どんな仕組みで回答を作るのですか？",
+                             "role":  "user"
+                         }
+                     ],
+    "reference_documents":  [
+                                "DOC018"
+                            ]
+}
