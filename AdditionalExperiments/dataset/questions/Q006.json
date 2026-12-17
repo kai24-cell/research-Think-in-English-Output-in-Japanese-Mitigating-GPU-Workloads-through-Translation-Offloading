@@ -1,0 +1,13 @@
+﻿{
+    "case_id":  "Q006",
+    "scenario":  "トヨタ自動車の事業概要",
+    "conversation":  [
+                         {
+                             "content":  "トヨタ自動車はどんな事業をしている会社ですか？",
+                             "role":  "user"
+                         }
+                     ],
+    "reference_documents":  [
+                                "DOC006"
+                            ]
+}

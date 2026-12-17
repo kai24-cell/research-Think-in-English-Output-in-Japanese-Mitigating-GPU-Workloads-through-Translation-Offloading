@@ -1,0 +1,13 @@
+﻿{
+    "case_id":  "Q015",
+    "scenario":  "新入社員の入社手続き",
+    "conversation":  [
+                         {
+                             "content":  "新入社員が入社するときに必要な手続きや提出書類を教えてください。",
+                             "role":  "user"
+                         }
+                     ],
+    "reference_documents":  [
+                                "DOC015"
+                            ]
+}

@@ -1,0 +1,13 @@
+﻿{
+    "case_id":  "Q016",
+    "scenario":  "GitHubのログインエラー",
+    "conversation":  [
+                         {
+                             "content":  "GitHubにログインできなくなりました。まず何を確認すればいいですか？",
+                             "role":  "user"
+                         }
+                     ],
+    "reference_documents":  [
+                                "DOC016"
+                            ]
+}

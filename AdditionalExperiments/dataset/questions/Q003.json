@@ -1,0 +1,13 @@
+﻿{
+    "case_id":  "Q003",
+    "scenario":  "京都の日帰り観光",
+    "conversation":  [
+                         {
+                             "content":  "京都駅を出発して、清水寺と二条城を1日で観光するプランを考えてください。",
+                             "role":  "user"
+                         }
+                     ],
+    "reference_documents":  [
+                                "DOC003"
+                            ]
+}

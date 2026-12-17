@@ -1,0 +1,13 @@
+﻿{
+    "case_id":  "Q017",
+    "scenario":  "GitHub REST APIでのIssue作成",
+    "conversation":  [
+                         {
+                             "content":  "GitHub REST APIを使ってIssueを作成する方法を教えてください。",
+                             "role":  "user"
+                         }
+                     ],
+    "reference_documents":  [
+                                "DOC017"
+                            ]
+}

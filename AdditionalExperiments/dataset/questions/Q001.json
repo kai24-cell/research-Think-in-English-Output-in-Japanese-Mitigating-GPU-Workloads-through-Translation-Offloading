@@ -1,0 +1,13 @@
+﻿{
+    "case_id":  "Q001",
+    "scenario":  "JR大阪駅からJR京都駅への行き方",
+    "conversation":  [
+                         {
+                             "content":  "JR大阪駅からJR京都駅までの行き方を教えてください。",
+                             "role":  "user"
+                         }
+                     ],
+    "reference_documents":  [
+                                "DOC001"
+                            ]
+}

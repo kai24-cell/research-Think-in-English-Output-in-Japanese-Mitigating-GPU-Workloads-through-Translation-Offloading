@@ -1,0 +1,13 @@
+﻿{
+    "case_id":  "Q011",
+    "scenario":  "Amazon.co.jpで購入した商品の返品",
+    "conversation":  [
+                         {
+                             "content":  "Amazon.co.jpで買った商品を返品するには、どうすればいいですか？",
+                             "role":  "user"
+                         }
+                     ],
+    "reference_documents":  [
+                                "DOC011"
+                            ]
+}

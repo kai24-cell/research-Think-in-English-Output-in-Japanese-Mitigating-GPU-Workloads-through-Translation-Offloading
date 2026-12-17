@@ -1,0 +1,13 @@
+﻿{
+    "case_id":  "Q014",
+    "scenario":  "出張交通費の精算",
+    "conversation":  [
+                         {
+                             "content":  "国内出張で使った電車代を精算するとき、何を用意すればいいですか？",
+                             "role":  "user"
+                         }
+                     ],
+    "reference_documents":  [
+                                "DOC014"
+                            ]
+}

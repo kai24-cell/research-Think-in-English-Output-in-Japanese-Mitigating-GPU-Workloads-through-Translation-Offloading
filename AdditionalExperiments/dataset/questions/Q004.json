@@ -1,0 +1,13 @@
+﻿{
+    "case_id":  "Q004",
+    "scenario":  "京都鉄道博物館周辺の宿泊",
+    "conversation":  [
+                         {
+                             "content":  "京都鉄道博物館に行く予定です。京都駅周辺に泊まると、博物館へのアクセスは便利ですか？",
+                             "role":  "user"
+                         }
+                     ],
+    "reference_documents":  [
+                                "DOC004"
+                            ]
+}
